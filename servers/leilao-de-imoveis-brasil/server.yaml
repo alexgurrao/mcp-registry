@@ -1,0 +1,19 @@
+name: leilao-de-imoveis-brasil
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: search
+  tags:
+    - search
+    - real-estate
+    - auctions
+    - brazil
+    - remote
+about:
+  title: Leilão De Imóveis Brasil
+  description: Search real properties up for auction across Brazil with current bid, appraisal, discount, closing date and official auctioneer link (5 read-only tools, no login or API key)
+  icon: https://www.google.com/s2/favicons?domain=leilaodeimoveisbr.com.br&sz=128
+remote:
+  transport_type: streamable-http
+  url: https://leilaodeimoveisbr.com.br/mcp
